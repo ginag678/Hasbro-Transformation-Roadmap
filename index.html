@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us: Hasbro Transformation Roadmap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1E2433;
+    --muted: #4B5466;
+    --paper: #F7F8FA;
+    --lane: #ECEFF4;
+    --line: #C9CFDA;
+    --crawl: #2B5D9B;
+    --walk: #E0A526;
+    --run: #B8352B;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 16px; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Atkinson Hyperlegible", "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  a { color: var(--crawl); }
+  a:focus-visible { outline: 3px solid var(--walk); outline-offset: 2px; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+
+  /* Site navigation (same as the other pages) */
+  .site-nav { border-bottom: 1px solid var(--line); background: #fff; }
+  .site-nav ul { list-style: none; margin: 0; padding: 14px 0; display: flex; gap: 26px; flex-wrap: wrap; }
+  .site-nav a { text-decoration: none; color: var(--muted); font-weight: 700; }
+  .site-nav a[aria-current="page"] { color: var(--ink); border-bottom: 3px solid var(--run); padding-bottom: 3px; }
+
+  /* Header */
+  header.page { padding: 40px 0 8px; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; max-width: 22ch; }
+  .sub { font-size: 1.15rem; color: var(--muted); margin: 0 0 22px; }
+  .intro { max-width: 72ch; font-size: 1.05rem; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
+
+  section.block { margin: 44px 0; }
+  section.block h2 { font-size: 1.5rem; margin: 0 0 14px; }
+  .prose { max-width: 72ch; }
+  .prose p { margin: 0 0 12px; font-size: 1.05rem; }
+  .ref { font-weight: 700; color: var(--ink); text-decoration: none; }
+
+  /* Team: cards borrow the roadmap's title-deed style */
+  .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .person { background: #fff; border: 2px solid var(--ink); border-radius: 4px; box-shadow: 4px 4px 0 var(--ink); padding: 16px 18px 18px; }
+  .person-head { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+  .person-head img, .person-head .initials { width: 104px; height: 104px; flex: 0 0 104px; border: 2px solid var(--ink); border-radius: 4px; object-fit: cover; }
+  .initials { display: flex; align-items: center; justify-content: center; background: var(--lane); color: var(--muted); font-size: 2.2rem; font-weight: 700; }
+  .person h3 { margin: 0; font-size: 1.2rem; line-height: 1.2; }
+  .person .role { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.3; }
+  .person .bio { margin: 0; font-size: 0.95rem; }
+
+  /* What each page lets the reader do */
+  .uses { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .uses article { background: #fff; border-top: 6px solid var(--ink); padding: 14px 16px 16px; }
+  .uses h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .uses h3 a { color: var(--ink); }
+  .uses p { margin: 0; font-size: 0.95rem; }
+
+  ol.sources { list-style: none; padding-left: 0; max-width: 80ch; font-size: 0.92rem; }
+  ol.sources li { display: grid; grid-template-columns: 42px 1fr; margin-bottom: 6px; }
+  ol.sources .sn { font-weight: 700; }
+  footer { border-top: 1px solid var(--line); padding: 18px 0 40px; color: var(--muted); font-size: 0.9rem; }
+
+  @media screen and (max-width: 960px) {
+    .team-grid, .uses { grid-template-columns: 1fr; }
+    h1 { font-size: 1.9rem; }
+  }
+
+  @media print {
+    @page { size: letter portrait; margin: 0.5in; }
+    html { font-size: 12px; }
+    body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .site-nav { display: none; }
+    .wrap { max-width: none; padding: 0; }
+    header.page { padding-top: 0; }
+    section.block { margin: 0 0 20px; break-inside: avoid; }
+    .person { box-shadow: 2px 2px 0 var(--ink); }
+    a { color: var(--ink); text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Site">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html" aria-current="page">About us</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="raci.html">RACI</a></li>
+      <li><a href="dashboard.html">QBR dashboard</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="page">
+    <h1>Hasbro: from toymaker to digital-first play company</h1>
+    <p class="sub">About us</p>
+    <p class="intro">We rebuilt Hasbro's digital transformation from its own filings and earnings remarks. The <a href="roadmap.html">roadmap</a> puts eight initiatives in the order they depend on each other, the <a href="raci.html">governance RACI</a> names who settles the decisions that order creates, and the <a href="dashboard.html">QBR dashboard</a> shows how leadership would check progress each quarter.</p>
+  </header>
+
+  <section class="block" aria-labelledby="team-h">
+    <h2 id="team-h">The team</h2>
+    <div class="team-grid">
+      <article class="person">
+        <div class="person-head">
+          <img src="images/gina-green.jpg" alt="Gina Green" width="104" height="104">
+          <div>
+            <h3>Gina Green</h3>
+            <p class="role">Member A: Roadmap Sequencer and Site Editor</p>
+          </div>
+        </div>
+        <p class="bio">Gina Green has a Master of Accountancy and 12 years in accounting, first in public accounting and since 2020 in corporate accounting at Wellstar, a health system. Having helped move a lease portfolio onto a new system at work, she put corporate process and systems modernization in Crawl, because AI in financial planning and forecasting can't run on finance processes that haven't been modernized yet. She owned the case research and the roadmap, reading Hasbro's 10-K, 8-Ks and earnings remarks to build the initiative list and source log, sequencing the eight initiatives into Crawl, Walk and Run, and putting the team site together.</p>
+      </article>
+
+      <article class="person">
+        <div class="person-head">
+          <img src="images/prakash-panda.jpg" alt="Prakash Panda" width="104" height="104">
+          <div>
+            <h3>Prakash Panda</h3>
+            <p class="role">Member B: Governance Designer</p>
+          </div>
+        </div>
+        <p class="bio">Prakash Panda is a senior technology leader with nearly two decades at Oracle, where as Group Manager, Release &amp; Operations he directed release engineering for Oracle Fusion HCM across thousands of high-availability cloud environments and brought AI features, including agentic AI, into production with near-zero downtime. Most recently he built ETL pipelines and ran scheduled production releases for a leading global bank under its change-approval process. A Certified AI-Empowered SAFe&reg; Agilist, he brought that change-control experience to the team's governance RACI, adding a column that names what actually enforces each approval.</p>
+      </article>
+
+      <article class="person">
+        <div class="person-head">
+          <img src="images/henry-pinzon.jpg" alt="Henry Pinzon" width="104" height="104">
+          <div>
+            <h3>Henry Pinzon</h3>
+            <p class="role">Member C: Dashboard Designer</p>
+          </div>
+        </div>
+        <p class="bio">Henry Pinzon, a Computer Science graduate of UCF, has worked as a full stack software engineer at Lockheed Martin since 2022, with experience in application development, maintenance and data migration. His data migration work shaped the QBR dashboard he designed, where every metric is tagged as reported, third-party or estimated so leaders can see how far to trust each number.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="aud-h">
+    <h2 id="aud-h">Who this is for</h2>
+    <div class="prose">
+      <p>Hasbro's new President of Wizards of the Coast &amp; Hasbro Digital Games. Dan Ayoub took the role on November 2, 2026 <a class="ref" href="#s21">[21]</a>. He inherits four of the eight initiatives on our roadmap, a $56 million digital games impairment recorded earlier this year <a class="ref" href="#s22">[22]</a>, and Exodus, the first self-published game, due on April 7, 2027 <a class="ref" href="#s24">[24]</a>.Within weeks of starting, he has to bring a recommendation to the quarterly business review on whether Hasbro should keep its 2027 games investment at plan.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="use-h">
+    <h2 id="use-h">What each page lets him do</h2>
+    <div class="uses">
+      <article>
+        <h3><a href="roadmap.html">Roadmap</a></h3>
+        <p>See which of the bets he inherited have already proven themselves. D&amp;D Beyond users grew more than 20% after the 2022 acquisition, which is why the third-party marketplace can scale on it. Self-published video games have no result yet, and the roadmap names the one Exodus has to deliver: launch sales against plan.</p>
+      </article>
+      <article>
+        <h3><a href="raci.html">RACI</a></h3>
+        <p>Know which calls are his. He is Accountable for who may use D&amp;D Beyond player data and for whether each brand's games are licensed or built in-house. Prioritizing games capital belongs to the CEO, so on Exodus funding he brings a recommendation, not a decision.</p>
+      </article>
+      <article>
+        <h3><a href="dashboard.html">QBR dashboard</a></h3>
+        <p>Walk into the Q4 2026 review prepared. Decision 2, keeping 2027 games investment at plan after the impairment, lands on his segment, and three of the eight metrics are his: D&amp;D Beyond user growth, publishers selling on the marketplace and the Exodus launch schedule.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="nov-h">
+    <h2 id="nov-h">What we added</h2>
+    <div class="prose">
+      <p>Hasbro's earnings remarks have highlighted MONOPOLY GO! and Baldur's Gate 3 as digital successes <a class="ref" href="#s8">[8]</a>, but neither is on our roadmap. Outside studios built both, so Hasbro gained no capability it can build on, and we sequenced by dependency rather than by headlines. That choice puts Magic: The Gathering Arena under both of Wizards' Walk initiatives, and it turns license-or-self-publish into a recurring decision with a named owner (<a href="raci.html">RACI</a> row 7).</p>
+      <p>Each of us also brought our own work into the analysis. Gina's accounting background put back-office modernization in Crawl as the base that AI in financial planning needs. Prakash's experience running releases under a bank's change-approval process led to an enforcement mechanism for every RACI row, because an approval nobody enforces gets skipped. Henry's data migration work led him to tag every dashboard metric as reported, third-party or estimated, and to call the overall rating provisional because both at-risk metrics are our estimates. Where the public record runs out, such as the missing sales target for Exodus, we say so instead of guessing.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="src-h">
+    <h2 id="src-h">Sources</h2>
+    <ol class="sources">
+      <li id="s8"><span class="sn">[8]</span><span>Hasbro, Q3 2023 management remarks, October 26, 2023, p. 3. <a href="https://corp.hasbro.com/static-files/e4ea25ee-9afa-4e94-9467-443df121a4c7">corp.hasbro.com</a></span></li>
+      <li id="s21"><span class="sn">[21]</span><span>Hasbro, "Hasbro Names Dan Ayoub President of Wizards of the Coast &amp; Hasbro Digital Games," press release, October 27, 2026. <a href="https://finviz.com/news/408880/hasbro-names-dan-ayoub-president-of-wizards-of-the-coast-hasbro-digital-games">finviz.com</a></span></li>
+      <li id="s22"><span class="sn">[22]</span><span>Hasbro, Q3 2026 results, Form 8-K Exhibit 99.1, October 20, 2026. <a href="https://www.sec.gov/Archives/edgar/data/0000046080/000004608026000058/exhibit991q32026.htm">sec.gov</a></span></li>
+      <li id="s24"><span class="sn">[24]</span><span>Archetype Entertainment, "Sci-Fi Action RPG EXODUS Launches April 7, 2027, Announced During gamescom Opening Night Live," press release, August 25, 2026. <a href="https://www.gamespress.com/Sci-Fi-Action-RPG-EXODUS-Launches-April-7-2027-Announced-During-gamesc">gamespress.com</a></span></li>
+    </ol>
+  </section>
+
+  <footer>ISM6346 Digital Transformation, Week 6 group activity. Source numbers match the team's reference list. Student project built from public information; not a Hasbro document.</footer>
+</div>
+
+</body>
+</html>
