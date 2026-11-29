@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{--navy:#0B2E6F;--blue:#0B63CE;--ink:#0F172A;--muted:#52525B;--line:#DCE3EE;--bg:#EEF2F8;
-        --crawl:#0B63CE;--walk:#6D28D9;--run:#BE185D;--amber:#F59E0B;}
+        --crawl:#0B63CE;--walk:#B45309;--run:#B91C1C;--amber:#F59E0B;}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.5}
   a{color:#0B4DA2}a:hover{color:var(--navy)}
@@ -62,10 +62,10 @@
 <div class="wrap">
 
 <nav>
-  <a href="index.html">About Us</a>
+  <a href="index.html">About us</a>
   <a href="roadmap.html">Roadmap</a>
-  <a class="here" href="raci.html">Governance RACI</a>
-  <a href="dashboard.html">QBR Dashboard</a>
+  <a class="here" href="raci.html">RACI</a>
+  <a href="dashboard.html">QBR dashboard</a>
 </nav>
 
 <header>
@@ -82,7 +82,7 @@
 <section>
   <h2>What this page does</h2>
   <p>The roadmap shows what Hasbro is building. This page sets out who settles the arguments that roadmap will create. Each row is a <b>recurring governance decision</b>, not a project task. It comes back every quarter, can escalate, and puts one part of Hasbro against another: Operational Excellence savings against growth spending, a studio's choice of tools against the shared platform, Wizards of the Coast's player data against outside publishers. Every row ties to a dependency arrow or phase on the <a href="roadmap.html">roadmap</a>, and three of them feed the "Decisions Required This Quarter" panel on the <a href="dashboard.html">QBR dashboard</a>.</p>
-  <p>Role titles come from Hasbro's own Executive Management page [20] and its July 2024 announcement creating the Chief Digital Information Officer role [21]. We use titles, not names, because the decision right belongs to the role and should survive a change of person.</p>
+  <p>Role titles come from Hasbro's own Executive Management page [20] and its July 2024 announcement creating the Chief Digital Information Officer role [23]. We use titles, not names, because the decision right belongs to the role and should survive a change of person.</p>
   <p>We added one column the brief did not ask for: an <b>enforcement mechanism</b> for each row. A RACI on paper says who must approve. The real test is what stops someone from going around that approval when they are in a hurry. Our own repository answers this with branch protection: no page reaches <code>main</code> without a teammate's approval. We ask the same question of each Hasbro decision. These mechanisms are <i>our proposals</i>. Hasbro has not disclosed how it enforces decision rights.</p>
 </section>
 
@@ -174,7 +174,7 @@
     <div class="card">
       <div class="head"><span class="num">2</span><h3>Exceptions to platform and AI-tool standards</h3></div>
       <div class="kv"><b>Roadmap decision point:</b> Arrow 5. Enterprise AI adoption runs on the modernized finance, accounting, IT and HR systems from Corporate process and systems modernization, including outsourcing. Every one-off tool weakens that shared base.</div>
-      <div class="acc"><b>Accountable: Chief Digital Information Officer.</b> Hasbro created this role in July 2024 to own its digital and IT strategy company-wide [21], and only an enterprise-wide owner can weigh one team's speed against the shared platform that Enterprise AI adoption runs on. The CDIO is not on Hasbro's Executive Management page [20], so a segment president who disputes a refusal escalates it to the CEO at the next QBR, and the refusal stands unless the CEO overturns it in writing. This matches the course's sample RACI, which makes the CIO Accountable for target architecture, and names who breaks the tie instead of leaving it to rank.</div>
+      <div class="acc"><b>Accountable: Chief Digital Information Officer.</b> Hasbro created this role in July 2024 to own its digital and IT strategy company-wide [23], and only an enterprise-wide owner can weigh one team's speed against the shared platform that Enterprise AI adoption runs on. The CDIO is not on Hasbro's Executive Management page [20], so a segment president who disputes a refusal escalates it to the CEO at the next QBR, and the refusal stands unless the CEO overturns it in writing. This matches the course's sample RACI, which makes the CIO Accountable for target architecture, and names who breaks the tie instead of leaving it to rank.</div>
       <div class="enf"><b>Enforcement (our proposal):</b> a tool not on the approved list gets no single sign-on and no production access key, and procurement will not pay its invoice without an approved exception number. AI agents get their own scoped identity under the same rule (see Week 6, section 6.19).</div>
     </div>
 
@@ -258,7 +258,7 @@
 
 <section>
   <h2>Sources</h2>
-  <p class="small">Source numbers match the team's reference list. [20] to [22] are new with this page and need adding to that list.</p>
+  <p class="small">Source numbers match the team's reference list.</p>
   <ul class="small">
     <li>[3] Hasbro, Q2 2022 results, Form 8-K Exhibit 99.1, July 19, 2022. sec.gov</li>
     <li>[8] Hasbro, Q3 2023 management remarks, October 26, 2023, pp. 2, 3 and 6. corp.hasbro.com</li>
@@ -267,8 +267,8 @@
     <li>[15] Hasbro, Q4 and full year 2025 management remarks, February 10, 2026, pp. 4, 5, 7 and 8. corp.hasbro.com</li>
     <li>[19] Hasbro, "Hasbro Reports Fourth Quarter and Full Year 2025 Financial Results," press release, February 10, 2026. newsroom.hasbro.com/node/36306</li>
     <li>[20] Hasbro, Executive Management (role titles and remits, including the CFO and COO's remit and the CEO's prior Wizards of the Coast role). <a href="https://corp.hasbro.com/node/5846">corp.hasbro.com/node/5846</a></li>
-    <li>[21] Hasbro, "Hasbro Strengthens Digital Capabilities and Supply Chain Productivity with 3 Senior Appointments," press release, July 11, 2024. <a href="https://newsroom.hasbro.com/node/35036">newsroom.hasbro.com/node/35036</a></li>
     <li>[22] Hasbro, Q3 2026 results, Form 8-K Exhibit 99.1 (digital games impairment), as used on the QBR dashboard. sec.gov</li>
+    <li>[23] Hasbro, "Hasbro Strengthens Digital Capabilities and Supply Chain Productivity with 3 Senior Appointments," press release, July 11, 2024. <a href="https://newsroom.hasbro.com/node/35036">newsroom.hasbro.com/node/35036</a></li>
   </ul>
 </section>
 
