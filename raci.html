@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governance RACI: Hasbro Transformation Decision Rights</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B2E6F;--blue:#0B63CE;--ink:#0F172A;--muted:#52525B;--line:#DCE3EE;--bg:#EEF2F8;
+        --crawl:#0B63CE;--walk:#B45309;--run:#B91C1C;--amber:#F59E0B;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.5}
+  a{color:#0B4DA2}a:hover{color:var(--navy)}
+  .wrap{max-width:1280px;margin:0 auto;padding:28px 32px 48px}
+  nav{display:flex;gap:18px;font-size:13px;font-weight:600;margin-bottom:14px}
+  nav a{text-decoration:none}
+  nav .here{color:var(--navy);border-bottom:2px solid var(--amber)}
+  header{background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#BFD3F5}
+  h1{margin:6px 0 8px;font-size:30px;font-weight:800;letter-spacing:-.01em}
+  .byline{font-size:14px;color:#E2E8F0}
+  .team{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:12px}
+  .team span{background:rgba(255,255,255,.12);border-radius:999px;padding:4px 12px}
+  .team span.me{background:#FEF3C7;color:#451A03;font-weight:700}
+  section{background:#fff;border-radius:14px;padding:20px 24px;margin-top:18px;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+  h2{margin:0 0 10px;font-size:19px;font-weight:800;color:var(--navy)}
+  h3{margin:0;font-size:15px;font-weight:700}
+  p{margin:0 0 10px;font-size:14px}
+  .small{font-size:12px;color:var(--muted)}
+  table{border-collapse:collapse;width:100%;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 9px;vertical-align:top;text-align:left}
+  thead th{background:#F6F8FC;font-size:12px;font-weight:700;color:var(--navy)}
+  .matrix th.role{text-align:center;width:86px;font-size:11.5px;line-height:1.3}
+  .matrix td.c{text-align:center;font-weight:800;font-size:14px}
+  .A{background:#FEF3C7;color:#92400E}
+  .R{background:#DBEAFE;color:#1E3A8A}
+  .C{background:#F1F5F9;color:#334155}
+  .I{color:#94A3B8}
+  .tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:5px;padding:1px 6px;margin:2px 3px 2px 0;white-space:nowrap}
+  .t-crawl{color:#fff;background:var(--crawl)}.t-walk{color:#fff;background:var(--walk)}.t-run{color:#fff;background:var(--run)}
+  .t-type{color:var(--navy);border:1px solid var(--navy)}
+  .t-dash{color:#92400E;background:#FEF3C7;border:1px solid var(--amber)}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;margin:10px 0 0}
+  .legend b{display:inline-block;width:24px;text-align:center;border-radius:4px;margin-right:5px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+  .card .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:var(--navy);color:#fff;font-weight:800;font-size:12px;flex:0 0 auto}
+  .card .head{display:flex;gap:10px;align-items:flex-start}
+  .kv{font-size:13px}
+  .kv b{color:var(--navy)}
+  .acc{background:#FFFBEB;border-left:4px solid var(--amber);border-radius:6px;padding:8px 10px;font-size:13px}
+  .enf{background:#F0F9FF;border-left:4px solid var(--blue);border-radius:6px;padding:8px 10px;font-size:13px}
+  ul{margin:4px 0 0 18px;padding:0;font-size:13px}
+  li{margin-bottom:4px}
+  footer{margin-top:18px;font-size:11.5px;color:var(--muted)}
+  @media (max-width:900px){.cards{grid-template-columns:1fr}}
+  @media print{body{background:#fff}section,header{box-shadow:none;break-inside:avoid}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a href="index.html">About us</a>
+  <a href="roadmap.html">Roadmap</a>
+  <a class="here" href="raci.html">RACI</a>
+  <a href="dashboard.html">QBR dashboard</a>
+</nav>
+
+<header>
+  <div class="eyebrow">Hasbro: from toymaker to digital-first play company · Governance RACI · Q4 2022 to Q2 2027</div>
+  <h1>Who decides: governance RACI for Hasbro's transformation</h1>
+  <div class="byline">Page owner: Prakash Panda, Member B: Governance Designer</div>
+  <div class="team">
+    <span><b>Gina Green</b> · Member A: Roadmap Sequencer and Site Editor</span>
+    <span class="me"><b>Prakash Panda</b> · Member B: Governance Designer</span>
+    <span><b>Henry Pinzon</b> · Member C: Dashboard Designer</span>
+  </div>
+</header>
+
+<section>
+  <h2>What this page does</h2>
+  <p>The roadmap shows what Hasbro is building. This page sets out who settles the arguments that roadmap will create. Each row is a <b>recurring governance decision</b>, not a project task. It comes back every quarter, can escalate, and puts one part of Hasbro against another: Operational Excellence savings against growth spending, a studio's choice of tools against the shared platform, Wizards of the Coast's player data against outside publishers. Every row ties to a dependency arrow or phase on the <a href="roadmap.html">roadmap</a>, and three of them feed the "Decisions Required This Quarter" panel on the <a href="dashboard.html">QBR dashboard</a>.</p>
+  <p>Role titles come from Hasbro's own Executive Management page [20] and its July 2024 announcement creating the Chief Digital Information Officer role [23]. We use titles, not names, because the decision right belongs to the role and should survive a change of person.</p>
+  <p>We added one column the brief did not ask for: an <b>enforcement mechanism</b> for each row. A RACI on paper says who must approve. The real test is what stops someone from going around that approval when they are in a hurry. Our own repository answers this with branch protection: no page reaches <code>main</code> without a teammate's approval. We ask the same question of each Hasbro decision. These mechanisms are <i>our proposals</i>. Hasbro has not disclosed how it enforces decision rights.</p>
+</section>
+
+<section>
+  <h2>The matrix</h2>
+  <table class="matrix">
+    <thead>
+      <tr>
+        <th style="width:30px">#</th>
+        <th>Recurring decision</th>
+        <th style="width:150px">Type · roadmap link</th>
+        <th class="role">CEO</th>
+        <th class="role">CFO &amp; COO</th>
+        <th class="role">Chief Digital Information Officer</th>
+        <th class="role">Chief Supply Chain Officer</th>
+        <th class="role">President, Wizards of the Coast &amp; Hasbro Digital Games</th>
+        <th class="role">President, Toys, Licensing &amp; Entertainment</th>
+        <th class="role">Chief Legal Officer</th>
+        <th class="role">Chief People Officer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Each quarter, reallocate transformation funding across initiatives, including how much Operational Excellence savings go to growth initiatives</td>
+        <td><span class="tag t-type">Budget allocation</span><span class="tag t-crawl">Crawl</span><span class="tag t-run">Run</span><span class="tag t-dash">Dashboard D1</span></td>
+        <td class="c C">C</td><td class="c A">A</td><td class="c R">R</td><td class="c R">R</td><td class="c R">R</td><td class="c R">R</td><td class="c I">I</td><td class="c C">C</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Approve or refuse exceptions to the enterprise platform and approved-AI-tool standards (a function or studio wanting a system or AI tool outside the shared stack)</td>
+        <td><span class="tag t-type">Architecture standards</span><span class="tag t-crawl">Arrow 5</span><span class="tag t-run">Run</span></td>
+        <td class="c I">I</td><td class="c C">C</td><td class="c A">A/R</td><td class="c C">C</td><td class="c C">C</td><td class="c C">C</td><td class="c C">C</td><td class="c I">I</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Decide who may access and use D&amp;D Beyond player data, and for what purposes, as outside publishers join the platform</td>
+        <td><span class="tag t-type">Data governance</span><span class="tag t-walk">Arrow 3</span><span class="tag t-run">Run</span></td>
+        <td class="c I">I</td><td class="c C">C</td><td class="c R">R</td><td class="c"></td><td class="c A">A</td><td class="c I">I</td><td class="c C">C</td><td class="c"></td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Set the scope of Enterprise AI adoption: which functions and uses are in scope, the adoption target, and where a team may opt out under company guidelines</td>
+        <td><span class="tag t-type">Data governance / AI policy (case-specific)</span><span class="tag t-crawl">Arrows 5, 6</span><span class="tag t-walk">Arrow 7</span><span class="tag t-run">Run</span><span class="tag t-dash">Dashboard D3</span></td>
+        <td class="c I">I</td><td class="c A">A</td><td class="c R">R</td><td class="c R">R</td><td class="c C">C</td><td class="c C">C</td><td class="c C">C</td><td class="c R">R</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>When digital-games capital or studio capacity is constrained, decide which initiatives and titles proceed, slip, or stop</td>
+        <td><span class="tag t-type">Initiative prioritization</span><span class="tag t-walk">Arrow 2</span><span class="tag t-walk">Walk</span><span class="tag t-dash">Dashboard D2</span></td>
+        <td class="c A">A</td><td class="c C">C</td><td class="c I">I</td><td class="c"></td><td class="c R">R</td><td class="c I">I</td><td class="c I">I</td><td class="c I">I</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Select, renew, or exit the third-party provider for outsourced corporate functions, and decide which further functions move to it</td>
+        <td><span class="tag t-type">Vendor &amp; partnership</span><span class="tag t-crawl">Crawl</span></td>
+        <td class="c I">I</td><td class="c A">A</td><td class="c R">R</td><td class="c I">I</td><td class="c"></td><td class="c"></td><td class="c C">C</td><td class="c C">C</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>For each brand's digital rights, license to an outside studio (the MONOPOLY GO! and Baldur's Gate 3 model) or build and publish in-house</td>
+        <td><span class="tag t-type">Case-specific: license vs. self-publish</span><span class="tag t-walk">Arrow 2</span><span class="tag t-walk">Walk</span></td>
+        <td class="c C">C</td><td class="c C">C</td><td class="c"></td><td class="c"></td><td class="c A">A</td><td class="c C">C</td><td class="c R">R</td><td class="c"></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="legend">
+    <span><b class="A">A</b>Accountable: owns the outcome. Exactly one per row.</span>
+    <span><b class="R">R</b>Responsible: does the work. More than one allowed.</span>
+    <span><b class="C">C</b>Consulted: heard <i>before</i> the decision.</span>
+    <span><b class="I">I</b>Informed: told <i>after</i>. No input right.</span>
+    <span><b>A/R</b>Accountable and does the work</span>
+    <span>Blank = no role in this decision</span>
+  </div>
+  <p class="small" style="margin-top:10px">Coverage of required decision types: budget allocation (1), architecture standards (2), data governance (3), initiative prioritization (5), vendor and partnership (6). Case-specific: data governance / AI policy for Enterprise AI adoption (4), license vs. self-publish (7). Type labels for rows 1, 4 and 5 match the labels on the dashboard's Decisions panel.</p>
+</section>
+
+<section>
+  <h2>Why each Accountable role carries its decision</h2>
+  <div class="cards">
+
+    <div class="card">
+      <div class="head"><span class="num">1</span><h3>Quarterly reallocation of transformation funding</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> the roadmap's Crawl rationale notes that “Hasbro said savings from both operations workstreams would fund growth initiatives.” Every quarter someone has to decide how much of those savings moves into Walk and Run work such as Enterprise AI adoption.</div>
+      <div class="acc"><b>Accountable: CFO &amp; COO.</b> Hasbro gives this one role both sides of the trade. She delivers the Operational Excellence program and its savings, and she owns business planning and analysis [20]. The person who generates the money should answer for where it goes.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> stage-gated release. Money for a Run initiative is released only at a QBR, and only once its Walk initiative's "ready to scale" signal on the roadmap has been met. Finance cannot open spend against a gate that has not been approved.</div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">2</span><h3>Exceptions to platform and AI-tool standards</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Arrow 5. Enterprise AI adoption runs on the modernized finance, accounting, IT and HR systems from Corporate process and systems modernization, including outsourcing. Every one-off tool weakens that shared base.</div>
+      <div class="acc"><b>Accountable: Chief Digital Information Officer.</b> Hasbro created this role in July 2024 to own its digital and IT strategy company-wide [23], and only an enterprise-wide owner can weigh one team's speed against the shared platform that Enterprise AI adoption runs on. The CDIO is not on Hasbro's Executive Management page [20], so a segment president who disputes a refusal escalates it to the CEO at the next QBR, and the refusal stands unless the CEO overturns it in writing. This matches the course's sample RACI, which makes the CIO Accountable for target architecture, and names who breaks the tie instead of leaving it to rank.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> a tool not on the approved list gets no single sign-on and no production access key, and procurement will not pay its invoice without an approved exception number. AI agents get their own scoped identity under the same rule (see Week 6, section 6.19).</div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">3</span><h3>Access to and use of D&amp;D Beyond player data</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Arrow 3. The D&amp;D Beyond third-party marketplace opens a platform with close to 10 million registered users [3] to outside publishers. What those publishers, and Hasbro's own teams, may see and use about players becomes a recurring question.</div>
+      <div class="acc"><b>Accountable: President, Wizards of the Coast &amp; Hasbro Digital Games.</b> D&amp;D Beyond is a Wizards platform and its players are Wizards' customers, so the commercial trade-off of sharing their data belongs to the business that answers for their trust. The CDIO builds the access controls and the Chief Legal Officer advises on privacy and publisher contracts. Neither should own a choice about the customer relationship.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> role-based access to player data with quarterly access reviews. Publisher contracts limit data use to named purposes, and every data export is logged.</div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">4</span><h3>Data governance / AI policy: scope of Enterprise AI adoption</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Arrows 5, 6 and 7 and the Run phase. Enterprise AI adoption scales Design acceleration's use of AI and relies on the back-office and supply chain work, moving into financial planning, forecasting, order management and supply chain operations. Hasbro lets each team choose whether to use AI under company guidelines [15], and the roadmap notes that scaling also requires training, redesigned workflows in the four functions and adoption tracking. Scope and opt-outs therefore have to be revisited as adoption data comes in.</div>
+      <div class="acc"><b>Accountable: CFO &amp; COO.</b> All four functions in the Run scope sit inside her remit, which includes business planning, data insights and supply chain operations [20]. That means she can actually require adoption there. Making the CDIO Accountable would give the decision to the role that supplies the tools rather than the one that owns the work, which is how a program reports "deployed" while adoption stalls.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> approved AI tools are reached only through enterprise sign-on, so usage is measured rather than self-reported. That usage feeds dashboard metric #6. Opting out needs a written reason logged against the guidelines.</div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">5</span><h3>Prioritizing digital-games capital and capacity</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Arrow 2 and the Walk phase. The roadmap says Self-published video games is ready to scale when Exodus launch sales meet plan (April 2027). Until then, every quarter has to decide what continues, especially after this year's $56M digital games impairment [22].</div>
+      <div class="acc"><b>Accountable: CEO.</b> This public bet crosses segments, drawing on Wizards' studios, the company's capital and Hasbro's stated move to a "digital-first play and IP company" [19], so only the CEO can trade it against the rest of the portfolio. The CEO previously ran Wizards and built its digital publishing capability [20], which gives him the authority but is also why this row needs pre-agreed kill criteria: the sponsor is close to the bet.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> kill and hold criteria are written <i>before</i> Exodus launches, for example a sales shortfall against the internal plan after the first two quarters, and reviewed at each QBR without re-debate (see section 6.28). <i>Gap: Hasbro has not published a sales target for Exodus, so the threshold would be internal.</i></div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">6</span><h3>Outsourcing provider for corporate functions</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Crawl. Corporate process and systems modernization, including outsourcing, moved certain corporate functions to a third-party provider in the December 2023 restructuring [9], with completion expected about Q4 2025. Renewals, scope expansions and exits recur.</div>
+      <div class="acc"><b>Accountable: CFO &amp; COO.</b> The outsourced work is mainly in accounting and finance, which she runs, and the savings count toward her Operational Excellence target [20]. The CDIO is Responsible for the IT side of the contract. The Chief People Officer is consulted because each move changes jobs.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> service-level terms with an exit clause, a quarterly vendor scorecard at the QBR, and a renewal that procurement cannot process without her sign-off. <i>Gap: Hasbro has not named the provider or the exact functions.</i></div>
+    </div>
+
+    <div class="card">
+      <div class="head"><span class="num">7</span><h3>License to a partner or self-publish</h3></div>
+      <div class="kv"><b>Roadmap decision point:</b> Arrow 2. Self-published video games builds on the in-house experience from Magic: The Gathering Arena. For each brand, Hasbro keeps choosing between licensing (MONOPOLY GO! with Scopely, Baldur's Gate 3 with Larian [8]) and building the game itself. Our roadmap leaves those licensed games off because Hasbro gains no capability from them, which is exactly why the choice needs an owner.</div>
+      <div class="acc"><b>Accountable: President, Wizards of the Coast &amp; Hasbro Digital Games.</b> The segment holds both the studios that would build a game and the digital licensing relationships that would otherwise carry it, so it owns the trade-off between them. The President of Toys, Licensing &amp; Entertainment is consulted as brand owner for non-Wizards brands. The Chief Legal Officer is Responsible for the deal terms.</div>
+      <div class="enf"><b>Enforcement (our proposal):</b> Legal will not execute a digital license without the Wizards President's sign-off in the contract workflow. <i>Gap: Hasbro does not disclose who signs these deals today.</i></div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Hand-off to the QBR dashboard</h2>
+  <p>Every item in the dashboard's "Decisions Required This Quarter" panel comes from a RACI row, not a new decision.</p>
+  <table>
+    <thead><tr><th>Dashboard</th><th>Decision this quarter</th><th>RACI row</th><th>Accountable</th><th>Decide by</th><th>Recommendation</th></tr></thead>
+    <tbody>
+      <tr><td>Decision 1</td><td>Approve added adoption support (training, workflow redesign) for AI in the 4 target functions</td><td>1 · Budget allocation</td><td>CFO &amp; COO</td><td>Jan 31, 2027 (before Q1 budgets lock)</td><td>Yes</td></tr>
+      <tr><td>Decision 2</td><td>Keep 2027 investment in Self-published video games at plan after this year's digital games impairment</td><td>5 · Initiative prioritization</td><td>CEO</td><td>Feb 2027 (Q4 results)</td><td>Yes, at plan, but only with kill criteria tied to Exodus launch sales agreed now. The roadmap's evidence for scaling is launch sales, so the decision to stop should rest on them rather than on the impairment alone.</td></tr>
+      <tr><td>Decision 3</td><td>Confirm which functions are in scope for the AI adoption target</td><td>4 · Data governance / AI policy</td><td>CFO &amp; COO</td><td>Mar 31, 2027 (before next QBR)</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+  <h3 style="margin-top:16px">Metric owners</h3>
+  <table style="margin-top:8px">
+    <thead><tr><th>Dashboard metric</th><th>Roadmap initiative</th><th>Owner</th></tr></thead>
+    <tbody>
+      <tr><td>#1 Cumulative Operational Excellence gross savings</td><td>Corporate process and systems modernization, including outsourcing; Global supply chain transformation</td><td>CFO &amp; COO</td></tr>
+      <tr><td>#2 Inventory level vs. last year</td><td>Global supply chain transformation</td><td>Chief Supply Chain Officer</td></tr>
+      <tr><td>#3 D&amp;D Beyond registered-user growth</td><td>D&amp;D Beyond acquisition</td><td>President, Wizards of the Coast &amp; Hasbro Digital Games</td></tr>
+      <tr><td>#4 Concept-to-prototype time reduction</td><td>Design acceleration</td><td>President, Toys, Licensing &amp; Entertainment</td></tr>
+      <tr><td>#5 Third-party publishers selling on D&amp;D Beyond</td><td>D&amp;D Beyond third-party marketplace</td><td>President, Wizards of the Coast &amp; Hasbro Digital Games</td></tr>
+      <tr><td>#6 Employee AI adoption rate at 90 days</td><td>Enterprise AI adoption</td><td>Chief Digital Information Officer</td></tr>
+      <tr><td>#7 Lower-value work hours freed by AI</td><td>Enterprise AI adoption</td><td>CFO &amp; COO</td></tr>
+      <tr><td>#8 Exodus launch schedule</td><td>Self-published video games</td><td>President, Wizards of the Coast &amp; Hasbro Digital Games</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Gaps and assumptions</h2>
+  <ul>
+    <li>Hasbro publishes its executive titles but not who holds which decision rights. Every Accountable assignment above is our reading of each role's published remit, not a disclosed Hasbro policy.</li>
+    <li>The enforcement mechanisms are our proposals. Hasbro's sources describe responsible-use guidelines for AI, not how approvals are enforced.</li>
+    <li>The Chief Digital Information Officer is not listed on Hasbro's Executive Management page, and Hasbro does not say whom the role reports to. The escalation path to the CEO in row 2 is our design.</li>
+    <li>Design acceleration (toy design) is assumed to sit under the President of Toys, Licensing &amp; Entertainment. Hasbro does not say which executive owns it.</li>
+    <li>The outsourcing provider and the exact outsourced functions are not named in the 10-K or the December 2023 8-K (row 6).</li>
+    <li>Hasbro does not disclose who approves digital licensing deals (row 7).</li>
+    <li>Decide-by dates are our proposals, timed to Hasbro's quarterly reporting cycle.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Sources</h2>
+  <p class="small">Source numbers match the team's reference list.</p>
+  <ul class="small">
+    <li>[3] Hasbro, Q2 2022 results, Form 8-K Exhibit 99.1, July 19, 2022. sec.gov</li>
+    <li>[8] Hasbro, Q3 2023 management remarks, October 26, 2023, pp. 2, 3 and 6. corp.hasbro.com</li>
+    <li>[9] Hasbro, Form 8-K on restructuring, event of December 9, 2023. sec.gov</li>
+    <li>[14] Hasbro, Form 10-K for fiscal 2024, Item 1 Business (pp. 6 to 16), filed February 27, 2025. sec.gov</li>
+    <li>[15] Hasbro, Q4 and full year 2025 management remarks, February 10, 2026, pp. 4, 5, 7 and 8. corp.hasbro.com</li>
+    <li>[19] Hasbro, "Hasbro Reports Fourth Quarter and Full Year 2025 Financial Results," press release, February 10, 2026. newsroom.hasbro.com/node/36306</li>
+    <li>[20] Hasbro, Executive Management (role titles and remits, including the CFO and COO's remit and the CEO's prior Wizards of the Coast role). <a href="https://corp.hasbro.com/node/5846">corp.hasbro.com/node/5846</a></li>
+    <li>[22] Hasbro, Q3 2026 results, Form 8-K Exhibit 99.1 (digital games impairment), as used on the QBR dashboard. sec.gov</li>
+    <li>[23] Hasbro, "Hasbro Strengthens Digital Capabilities and Supply Chain Productivity with 3 Senior Appointments," press release, July 11, 2024. <a href="https://newsroom.hasbro.com/node/35036">newsroom.hasbro.com/node/35036</a></li>
+  </ul>
+</section>
+
+<footer>ISM6346 Digital Transformation, Week 6 group activity. Source numbers match the team's reference list. Student project built from public information; not a Hasbro document.</footer>
+</div>
+</body>
+</html>
