@@ -41,7 +41,26 @@
   header.page { padding: 40px 0 8px; }
   h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; max-width: 22ch; }
   .sub { font-size: 1.15rem; color: var(--muted); margin: 0 0 22px; }
-  .intro { max-width: 72ch; font-size: 1.05rem; margin: 0; padding-top: 18px; border-top: 1px solid var(--line); }
+  .intro { max-width: 72ch; font-size: 1.05rem; margin: 0; }
+
+  /* Hero: the roadmap in miniature, same phase colors as the roadmap page */
+  .hero { background: var(--lane); border-radius: 6px; padding: 18px 22px 20px; margin: 0 0 24px; }
+  .hero-title { font-size: 1.15rem; margin: 0 0 14px; }
+  .hero-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; list-style: none; margin: 0; padding: 0; }
+  .hero-phase .phase-head { padding-top: 8px; border-top: 6px solid; margin-bottom: 12px; }
+  .hero-phase.crawl .phase-head { border-color: var(--crawl); }
+  .hero-phase.walk .phase-head { border-color: var(--walk); }
+  .hero-phase.run .phase-head { border-color: var(--run); }
+  .phase-head h3 { margin: 0; font-size: 1.1rem; }
+  .phase-head p { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
+  .hero-phase ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .mini { border: 2px solid var(--ink); border-radius: 4px; box-shadow: 3px 3px 0 var(--ink); padding: 8px 11px; font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: #fff; }
+  .mini.crawl { background: var(--crawl); }
+  .mini.walk { background: var(--walk); color: var(--ink); }
+  .mini.run { background: var(--run); }
+  .mark { display: inline-block; background: #fff; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 999px; padding: 0 8px; font-size: 0.75rem; font-weight: 700; line-height: 1.5; vertical-align: 1px; }
+  .mini .mark { margin-top: 6px; }
+  .hero-note { margin: 16px 0 0; font-size: 0.95rem; }
 
   section.block { margin: 44px 0; }
   section.block h2 { font-size: 1.5rem; margin: 0 0 14px; }
@@ -72,7 +91,8 @@
   footer { border-top: 1px solid var(--line); padding: 18px 0 40px; color: var(--muted); font-size: 0.9rem; }
 
   @media screen and (max-width: 960px) {
-    .team-grid, .uses { grid-template-columns: 1fr; }
+    .team-grid, .uses, .hero-board { grid-template-columns: 1fr; }
+    .hero-phase { margin-bottom: 16px; }
     h1 { font-size: 1.9rem; }
   }
 
@@ -104,8 +124,37 @@
 
 <div class="wrap">
   <header class="page">
-    <h1>Hasbro: from toymaker to digital-first play company</h1>
+    <h1>Hasbro: From Toymaker to Digital-First Play Company</h1>
     <p class="sub">About us</p>
+    <section class="hero" aria-labelledby="hero-h">
+      <h2 id="hero-h" class="hero-title">Eight initiatives, Q4 2022 to Q2 2027</h2>
+      <div class="hero-board">
+        <div class="hero-phase crawl">
+          <div class="phase-head"><h3>Crawl</h3><p>Foundations that later work needs</p></div>
+          <ul>
+            <li class="mini crawl">Magic: The Gathering Arena<br><span class="mark">Wizards</span></li>
+            <li class="mini crawl">Corporate process and systems modernization, including outsourcing</li>
+            <li class="mini crawl">Global supply chain transformation</li>
+          </ul>
+        </div>
+        <div class="hero-phase walk">
+          <div class="phase-head"><h3>Walk</h3><p>Limited deployment: one brand, function or set of titles</p></div>
+          <ul>
+            <li class="mini walk">D&amp;D Beyond acquisition<br><span class="mark">Wizards</span></li>
+            <li class="mini walk">Design acceleration</li>
+            <li class="mini walk">Self-published video games<br><span class="mark">Wizards</span></li>
+          </ul>
+        </div>
+        <div class="hero-phase run">
+          <div class="phase-head"><h3>Run</h3><p>Full scope, with organizational change</p></div>
+          <ul>
+            <li class="mini run">D&amp;D Beyond third-party marketplace<br><span class="mark">Wizards</span></li>
+            <li class="mini run">Enterprise AI adoption</li>
+          </ul>
+        </div>
+      </div>
+      <p class="hero-note"><span class="mark">Wizards</span> marks the four initiatives the new President of Wizards of the Coast &amp; Hasbro Digital Games inherits. <a href="roadmap.html">See how all eight depend on each other on the roadmap</a>.</p>
+    </section>
     <p class="intro">We rebuilt Hasbro's digital transformation from its own filings and earnings remarks. The <a href="roadmap.html">roadmap</a> puts eight initiatives in the order they depend on each other, the <a href="raci.html">governance RACI</a> names who settles the decisions that order creates, and the <a href="dashboard.html">QBR dashboard</a> shows how leadership would check progress each quarter.</p>
   </header>
 
