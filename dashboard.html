@@ -41,6 +41,9 @@
   .site-nav ul { list-style: none; margin: 0; padding: 14px 0; display: flex; gap: 26px; flex-wrap: wrap; }
   .site-nav a { text-decoration: none; color: var(--muted); font-weight: 700; }
   .site-nav a[aria-current="page"] { color: var(--ink); border-bottom: 3px solid var(--run); padding-bottom: 3px; }
+  /* Keep the nav at the same width and position as the other pages, even though the dashboard itself is wider */
+  .site-nav { line-height: 1.5; }
+  .site-nav .wrap { max-width: 1240px; padding: 0 28px; }
 
   main { display: flex; flex-direction: column; gap: 16px; padding: 24px 0 32px; }
 
